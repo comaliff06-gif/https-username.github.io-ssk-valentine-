@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heyy SK's Azhagii 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: white;
+  text-align: center;
+}
+
+/* 🌈 Animated Gradient Background */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,#ff0066,#ff4d6d,#ff758f,#ff0066);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  z-index: -1;
+}
+@keyframes gradientBG {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* Pages */
+.page {
+  display: none;
+  padding: 50px 20px;
+  animation: fade 1s ease;
+}
+.active { display: block; }
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Glowing Title */
+h1 {
+  font-size: 2.7em;
+  text-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
+
+/* Buttons */
+button {
+  background: white;
+  color: #ff0066;
+  border: none;
+  padding: 14px 30px;
+  font-size: 1.2em;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px white;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 22px;
+  animation: floatHearts 7s linear infinite;
+}
+@keyframes floatHearts {
+  0% { transform: translateY(0); opacity:1; }
+  100% { transform: translateY(-110vh); opacity:0; }
+}
+
+/* Photo Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.gallery img {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: 0.4s;
+  cursor: pointer;
+}
+.gallery img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px white;
+}
+
+/* 🔍 FULL IMAGE MODAL */
+#imgModal {
+  display:none;
+  position:fixed;
+  z-index:9999;
+  left:0; top:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+}
+#imgModal img {
+  max-width:90%;
+  max-height:90%;
+  border-radius:20px;
+  box-shadow:0 0 25px white;
+}
+
+/* Fireworks */
+.firework {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  animation: explode 1s ease-out forwards;
+}
+@keyframes explode {
+  from { transform: scale(1); opacity:1; }
+  to { transform: scale(10); opacity:0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio controls autoplay loop>
+  <source src="audiosk.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💗 FLOATING HEARTS -->
+<div class="heart" style="left:10%">💗</div>
+<div class="heart" style="left:30%">💗</div>
+<div class="heart" style="left:50%">💗</div>
+<div class="heart" style="left:70%">💗</div>
+<div class="heart" style="left:90%">💗</div>
+
+<!-- PAGE 1 -->
+<div class="page active">
+  <h1>Heyy SK's Azhagii 💗</h1>
+  <p>next kudu pondati 💯💗</p>
+  <button onclick="nextPage()">Next 💗</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <h1>Our Beginning 💞</h1>
+  <p>
+    Oct 19 2025 namma first first meet panom 😌💗<br><br>
+    Oct 20 our first walk together ponathu💗<br><br>
+    naan kooda Jigardhanda vangi kudutheney pondatii 😅💗<br><br>
+    But appo therila namma life pooram ipdi senthu nadanthu travel pana poromnu
+    epdiyo antha Murugan grace 💗 Nammala sethu vachutaru 💯😌
+  </p>
+  <button onclick="nextPage()">Next 💗</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <h1>First Ride 🛵💗</h1>
+  <p>
+    kodai la En vandila okkanthuta pondati nee 😳💗… unforgettable moment 💗<br><br>
+    enala marakkave mudiyathu💗🫠
+    Knja neram than dii… but enaku lifetime memory 💗💯
+  </p>
+  <button onclick="nextPage()">Next 💗</button>
+</div>
+
+<!-- PAGE 4 PHOTOS -->
+<div class="page">
+  <h1>Our Memories 📸💗</h1>
+
+  <div class="gallery">
+    <img src="sk1.jpg">
+    <img src="sk13.jpg">
+    <img src="sk3.jpg">
+    <img src="sk4.jpg">
+    <img src="sk5.jpg">
+    <img src="img10.jpg">
+    <img src="img13.jpg">
+    <img src="img2.jpg">
+    <img src="img5.jpg">
+    <img src="sk12.jpg">
+    <img src="sk14.jpg">
+    <img src="sk15.jpg">
+    <img src="sk16.jpg">
+    <img src="img3.png">
+    <img src="img9.jpg">
+    <img src="sk17.jpg">
+    <img src="img6.JPG">
+    <img src="img7.JPG">
+    <img src="img12.jpg">
+    <img src="img11.jpg">
+    
+  </div>
+
+  <button onclick="nextPage()">Next 💗</button>
+</div>
+
+<!-- FINAL PAGE -->
+<div class="page">
+  <h1>Happy Valentine's Day Pondati 💗</h1>
+  <p>Love you diii 🌍🫂💯💗</p>
+
+  <button onclick="celebrate()">YES 💗</button>
+
+  <h2 id="finalMsg" style="display:none;">
+    epovumey ithey love ah en pondati kudupen 💗<br>
+    i will be always with you dii and Love you so much 💗🫂🌍💯
+  </h2>
+</div>
+
+<!-- 🔍 IMAGE FULL VIEW MODAL -->
+<div id="imgModal">
+  <img id="modalImg">
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll('.page');
+
+function nextPage() {
+  pages[currentPage].classList.remove('active');
+  currentPage++;
+  if (currentPage < pages.length) {
+    pages[currentPage].classList.add('active');
+  }
+}
+
+/* 🎆 FIREWORKS + FINAL MESSAGE */
+function celebrate() {
+  document.getElementById("finalMsg").style.display = "block";
+
+  for (let i = 0; i < 40; i++) {
+    const fw = document.createElement("div");
+    fw.className = "firework";
+    fw.style.left = Math.random()*100+"vw";
+    fw.style.top = Math.random()*100+"vh";
+    fw.style.backgroundColor =
+      ["#fff","#ff0","#ff69b4","#00ffff","#ff0066"][Math.floor(Math.random()*5)];
+    document.body.appendChild(fw);
+    setTimeout(()=>fw.remove(),1000);
+  }
+}
+
+/* 🔍 IMAGE CLICK FULL VIEW */
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+
+document.querySelectorAll(".gallery img").forEach(img => {
+  img.onclick = () => {
+    modal.style.display = "flex";
+    modalImg.src = img.src;
+  };
+});
+
+modal.onclick = () => modal.style.display = "none";
+</script>
+
+</body>
+</html>
